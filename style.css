@@ -1,0 +1,122 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  overflow-x: hidden;
+}
+
+/* GENERAL */
+.section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #ffc0cb, #ffb6c1); /* Pink romantic background */
+  position: relative;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: none;
+  background: hotpink;
+  color: white;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+/* BACKGROUND ILLUSTRATION */
+.background-illustration img {
+  position: absolute;
+  width: 200px;
+  bottom: 10px;
+  right: 10px;
+  opacity: 0.8;
+}
+
+/* LANDING PAGE */
+.animated-text {
+  font-size: 48px;
+  color: #ff1493;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.chocolate-hearts div {
+  position: absolute;
+  font-size: 24px;
+}
+
+/* WISHES PAGE */
+.big-wish {
+  font-size: 42px;
+  color: #ff1493;
+  animation: pulse 2s infinite;
+  margin-bottom: 50px;
+}
+
+@keyframes pulse {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+.wish-block {
+  margin: 80px 0;
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeUp 1s forwards;
+}
+
+.wish-block img {
+  width: 80%;
+  max-width: 320px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.3);
+}
+
+.wish-block p {
+  font-size: 22px;
+  margin-top: 15px;
+  color: #ff4f9a;
+}
+
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.sticker-area {
+  margin: 60px 0;
+}
+
+.spin {
+  font-size: 40px;
+  margin: 10px;
+  animation: spin360 6s linear infinite;
+}
+
+@keyframes spin360 {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* FINAL GIFT */
+.gift-gif {
+  width: 260px;
+  margin: 20px auto;
+  display: none;
+}
+
+#giftsText {
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 20px;
+}
